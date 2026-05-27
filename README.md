@@ -177,7 +177,6 @@ SUPABASE_SERVICE_ROLE_KEY=tu_service_role_key
 npm run dev
 ```
 
-Si el proyecto está dividido por módulos, ejecuta el frontend y el backend de acuerdo con los scripts definidos.
 
 ---
 
@@ -219,11 +218,9 @@ Proyecto en desarrollo como parte de una **Residencia Profesional** del **Instit
 
 ## Posibles mejoras futuras
 
-- Paneles más avanzados de analítica para docentes.
 - Mayor variedad de actividades cognitivas.
 - Personalización de apoyos por perfil de estudiante.
 - Exportación de reportes de progreso.
-- Mejora continua en criterios de accesibilidad y experiencia de usuario.
 
 ---
 
@@ -233,19 +230,3 @@ Proyecto en desarrollo como parte de una **Residencia Profesional** del **Instit
 - **José Preciado Becerra**
 
 ---
-
-## Contexto académico
-
-Este proyecto forma parte del desarrollo de una residencia profesional enfocada en el diseño e implementación de una herramienta web educativa accesible, alineada con necesidades de inclusión, accesibilidad digital y apoyo al aprendizaje en educación básica.
-
----
-
-## Licencia
-
-Pendiente de definir.
-
-Si deseas publicar este proyecto formalmente en GitHub, se recomienda agregar una licencia, por ejemplo:
-
-- MIT
-- Apache 2.0
-- GPLv3
